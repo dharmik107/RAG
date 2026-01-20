@@ -1,0 +1,3 @@
+ conda activate myenv     
+   pcsk_2ndtRk_CD2DC2T2bkK33jXBDdq3inDqnzHZekcc9vLREhdXqxut39ToZg5n92GQk92sLDF 
+   V3BRVjRTZWowNGNZMmR6Ul9QM1VUbzdOMHRCd01iQXNCaE9IME1WczJlMW5yYmF3SjgxL3g1KzhlKzI4PV92MjAw

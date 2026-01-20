@@ -1,0 +1,7 @@
+transformers
+qwen-vl-utils
+torch
+faiss-cpu
+qdrant-client
+chromadb
+pinecone
